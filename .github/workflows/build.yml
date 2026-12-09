@@ -94,4 +94,3 @@ jobs:
             dist/**/*.dmg
             dist/**/*.exe
           body_path: RELEASE.md
-          

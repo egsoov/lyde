@@ -1,0 +1,7 @@
+node_modules/
+.tools/
+src-tauri/target/
+src-tauri/gen/
+src-tauri/binaries/sing-box-*
+src-tauri/binaries/xray-*
+.DS_Store
